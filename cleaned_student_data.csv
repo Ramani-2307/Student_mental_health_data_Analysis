@@ -1,0 +1,503 @@
+gender,Age,"Academic Pressure","Study Satisfaction","Sleep Duration","Dietary Habits","Have you ever had suicidal thoughts ?","Study Hours","Financial Stress","Family History of Mental Illness",Depression,Age_group,index_column
+M,28,2,4,"7-8 hours",Moderate,Yes,9,2,Yes,No,A2,1
+M,30,1,4,"Less than 5 hours",Healthy,No,10,1,Yes,No,A2,2
+M,28,4,5,"5-6 hours",Healthy,Yes,7,1,Yes,No,A2,3
+M,34,4,3,"More than 8 hours",Unhealthy,No,7,1,No,No,A3,4
+M,25,1,3,"5-6 hours",Unhealthy,Yes,10,4,No,Yes,A2,5
+M,23,1,4,"More than 8 hours",Unhealthy,Yes,7,2,Yes,No,A1,6
+M,25,3,2,"More than 8 hours",Unhealthy,Yes,4,4,No,Yes,A2,7
+F,22,1,2,"More than 8 hours",Healthy,Yes,3,4,No,No,A1,8
+F,32,5,4,"Less than 5 hours",Unhealthy,Yes,0,3,Yes,Yes,A3,9
+F,31,1,5,"More than 8 hours",Healthy,Yes,4,2,Yes,No,A3,10
+M,33,4,4,"5-6 hours",Moderate,Yes,7,5,Yes,Yes,A3,11
+F,22,1,4,"Less than 5 hours",Unhealthy,No,7,5,Yes,No,A1,12
+F,25,2,5,"5-6 hours",Moderate,No,3,5,No,No,A2,13
+M,30,3,1,"7-8 hours",Moderate,No,10,1,No,No,A2,14
+M,19,4,4,"5-6 hours",Unhealthy,Yes,1,4,Yes,Yes,A1,15
+F,34,4,2,"More than 8 hours",Moderate,Yes,6,2,No,Yes,A3,16
+F,20,4,1,"More than 8 hours",Healthy,Yes,3,4,Yes,Yes,A1,17
+F,29,3,3,"5-6 hours",Healthy,Yes,10,1,Yes,Yes,A2,18
+F,33,1,4,"More than 8 hours",Moderate,No,10,3,No,No,A3,19
+M,33,4,3,"Less than 5 hours",Unhealthy,Yes,10,1,No,Yes,A3,20
+F,25,3,1,"7-8 hours",Healthy,No,9,3,No,No,A2,21
+M,27,5,5,"Less than 5 hours",Healthy,Yes,6,3,Yes,Yes,A2,22
+F,23,4,1,"More than 8 hours",Healthy,No,8,4,No,Yes,A1,23
+F,18,4,4,"5-6 hours",Unhealthy,No,10,2,No,Yes,A1,24
+F,33,4,3,"7-8 hours",Healthy,No,2,2,No,No,A3,25
+F,23,1,1,"5-6 hours",Healthy,No,8,4,Yes,No,A1,26
+M,28,5,4,"More than 8 hours",Moderate,Yes,6,4,No,Yes,A2,27
+F,26,3,3,"More than 8 hours",Moderate,No,10,3,No,No,A2,28
+F,27,5,2,"Less than 5 hours",Unhealthy,No,5,5,No,Yes,A2,29
+M,33,5,5,"More than 8 hours",Moderate,Yes,11,1,Yes,Yes,A3,30
+F,32,1,4,"More than 8 hours",Unhealthy,Yes,0,2,No,No,A3,31
+F,30,2,3,"Less than 5 hours",Unhealthy,No,2,1,No,No,A2,32
+F,31,3,4,"7-8 hours",Moderate,No,0,2,Yes,No,A3,33
+M,21,2,4,"More than 8 hours",Unhealthy,Yes,3,3,Yes,Yes,A1,34
+M,32,3,2,"7-8 hours",Moderate,Yes,8,2,Yes,Yes,A3,35
+M,26,1,2,"Less than 5 hours",Moderate,No,7,5,Yes,No,A2,36
+M,33,4,4,"7-8 hours",Healthy,Yes,11,1,Yes,No,A3,37
+M,20,3,1,"7-8 hours",Moderate,Yes,4,4,Yes,Yes,A1,38
+M,28,3,5,"5-6 hours",Moderate,Yes,10,4,Yes,Yes,A2,39
+F,20,3,2,"7-8 hours",Moderate,Yes,5,4,Yes,Yes,A1,40
+M,30,5,1,"5-6 hours",Moderate,Yes,10,2,Yes,Yes,A2,41
+M,34,1,4,"7-8 hours",Healthy,No,4,3,No,No,A3,42
+M,21,1,4,"5-6 hours",Unhealthy,No,9,5,No,No,A1,43
+F,22,4,2,"5-6 hours",Healthy,Yes,8,2,No,Yes,A1,44
+M,33,4,3,"Less than 5 hours",Unhealthy,Yes,8,3,Yes,Yes,A3,45
+M,23,4,1,"5-6 hours",Moderate,No,8,2,No,Yes,A1,46
+F,18,4,4,"7-8 hours",Unhealthy,No,7,2,No,Yes,A1,47
+M,20,4,3,"5-6 hours",Healthy,No,9,5,No,Yes,A1,48
+M,29,5,5,"Less than 5 hours",Unhealthy,No,11,5,Yes,Yes,A2,49
+M,18,1,4,"Less than 5 hours",Unhealthy,No,5,4,Yes,No,A1,50
+M,28,4,2,"5-6 hours",Unhealthy,No,11,1,Yes,Yes,A2,51
+M,21,3,5,"5-6 hours",Healthy,No,5,2,No,No,A1,52
+M,30,5,2,"5-6 hours",Unhealthy,Yes,0,2,No,Yes,A2,53
+M,31,2,4,"5-6 hours",Unhealthy,No,0,1,No,No,A3,54
+F,31,5,4,"5-6 hours",Healthy,Yes,6,4,No,Yes,A3,55
+M,20,1,3,"More than 8 hours",Moderate,No,7,2,No,No,A1,56
+F,24,3,1,"More than 8 hours",Unhealthy,Yes,11,3,Yes,Yes,A1,57
+F,24,5,1,"7-8 hours",Healthy,No,8,5,No,Yes,A1,58
+F,26,4,5,"More than 8 hours",Healthy,No,7,4,Yes,No,A2,59
+F,20,3,2,"7-8 hours",Moderate,Yes,2,1,Yes,Yes,A1,60
+M,24,2,1,"7-8 hours",Unhealthy,Yes,11,5,No,Yes,A1,61
+F,28,3,2,"Less than 5 hours",Healthy,Yes,10,3,Yes,Yes,A2,62
+F,30,3,3,"More than 8 hours",Moderate,Yes,10,1,No,No,A2,63
+F,23,5,5,"Less than 5 hours",Unhealthy,Yes,2,1,Yes,Yes,A1,64
+M,33,3,5,"5-6 hours",Healthy,Yes,1,4,No,No,A3,65
+M,25,1,1,"5-6 hours",Moderate,Yes,12,3,Yes,Yes,A2,66
+F,24,4,4,"7-8 hours",Moderate,No,0,4,Yes,No,A1,67
+F,20,2,5,"More than 8 hours",Unhealthy,Yes,4,2,No,No,A1,68
+F,29,3,3,"7-8 hours",Healthy,Yes,5,5,Yes,Yes,A2,69
+M,19,2,5,"5-6 hours",Healthy,No,9,1,Yes,No,A1,70
+F,19,1,1,"5-6 hours",Healthy,Yes,10,3,No,Yes,A1,71
+F,33,4,1,"Less than 5 hours",Healthy,Yes,10,3,Yes,Yes,A3,72
+F,31,1,4,"More than 8 hours",Unhealthy,Yes,0,1,No,No,A3,73
+M,21,5,1,"More than 8 hours",Unhealthy,Yes,3,5,Yes,Yes,A1,74
+F,25,2,2,"More than 8 hours",Moderate,No,11,2,Yes,No,A2,75
+M,18,5,5,"5-6 hours",Moderate,No,3,4,No,Yes,A1,76
+F,31,5,1,"7-8 hours",Healthy,Yes,2,5,Yes,Yes,A3,77
+M,28,5,3,"5-6 hours",Healthy,Yes,8,3,Yes,Yes,A2,78
+M,23,5,2,"More than 8 hours",Moderate,No,10,4,No,Yes,A1,79
+M,26,4,3,"5-6 hours",Moderate,Yes,6,3,Yes,Yes,A2,80
+F,23,1,3,"Less than 5 hours",Healthy,Yes,0,3,No,No,A1,81
+M,33,2,5,"More than 8 hours",Unhealthy,Yes,6,5,Yes,No,A3,82
+F,33,4,5,"7-8 hours",Healthy,No,12,4,Yes,No,A3,83
+M,21,1,4,"Less than 5 hours",Moderate,No,2,2,No,No,A1,84
+F,20,5,5,"More than 8 hours",Unhealthy,Yes,2,5,No,Yes,A1,85
+M,24,1,4,"Less than 5 hours",Unhealthy,No,9,5,No,No,A1,86
+M,29,4,3,"More than 8 hours",Unhealthy,Yes,1,3,No,Yes,A2,87
+F,22,2,5,"More than 8 hours",Unhealthy,Yes,7,5,No,Yes,A1,88
+F,32,4,3,"Less than 5 hours",Healthy,Yes,11,4,No,Yes,A3,89
+M,18,3,4,"Less than 5 hours",Moderate,Yes,9,1,No,Yes,A1,90
+F,20,1,3,"7-8 hours",Healthy,Yes,0,5,No,No,A1,91
+M,28,2,5,"5-6 hours",Healthy,No,4,1,Yes,No,A2,92
+M,33,3,1,"5-6 hours",Moderate,No,12,2,No,No,A3,93
+F,21,1,4,"7-8 hours",Healthy,No,8,5,Yes,No,A1,94
+F,23,4,4,"More than 8 hours",Unhealthy,Yes,1,4,No,Yes,A1,95
+F,19,4,5,"7-8 hours",Moderate,Yes,12,5,No,Yes,A1,96
+M,31,2,3,"More than 8 hours",Unhealthy,No,3,3,Yes,No,A3,97
+F,23,2,2,"More than 8 hours",Healthy,No,1,1,Yes,No,A1,98
+F,20,1,3,"7-8 hours",Unhealthy,No,2,2,Yes,No,A1,99
+F,21,1,3,"5-6 hours",Unhealthy,No,11,1,No,No,A1,100
+M,24,3,4,"More than 8 hours",Healthy,Yes,1,3,No,No,A1,101
+M,30,3,2,"7-8 hours",Unhealthy,Yes,2,4,Yes,Yes,A2,102
+F,30,4,3,"More than 8 hours",Unhealthy,No,8,2,Yes,No,A2,103
+M,31,2,4,"More than 8 hours",Unhealthy,No,10,1,No,No,A3,104
+M,31,3,5,"Less than 5 hours",Moderate,Yes,10,4,No,Yes,A3,105
+F,33,3,2,"7-8 hours",Moderate,No,11,5,Yes,No,A3,106
+M,22,4,2,"More than 8 hours",Unhealthy,No,10,1,Yes,Yes,A1,107
+F,21,3,1,"Less than 5 hours",Healthy,Yes,9,3,Yes,Yes,A1,108
+F,33,2,3,"7-8 hours",Moderate,Yes,12,5,Yes,Yes,A3,109
+M,31,2,2,"7-8 hours",Healthy,No,2,4,Yes,No,A3,110
+M,34,1,3,"More than 8 hours",Unhealthy,Yes,11,2,Yes,No,A3,111
+M,18,5,2,"Less than 5 hours",Moderate,Yes,12,1,Yes,Yes,A1,112
+M,25,3,5,"7-8 hours",Unhealthy,Yes,2,1,No,No,A2,113
+M,30,3,4,"7-8 hours",Moderate,Yes,0,2,Yes,No,A2,114
+F,29,2,4,"7-8 hours",Healthy,Yes,0,1,No,No,A2,115
+M,30,5,1,"Less than 5 hours",Unhealthy,No,2,5,Yes,Yes,A2,116
+M,21,5,3,"7-8 hours",Unhealthy,No,6,4,Yes,Yes,A1,117
+M,20,4,3,"7-8 hours",Healthy,No,11,2,Yes,Yes,A1,118
+F,29,3,5,"Less than 5 hours",Moderate,Yes,4,3,Yes,Yes,A2,119
+F,28,1,3,"Less than 5 hours",Moderate,Yes,0,2,Yes,No,A2,120
+M,26,4,1,"More than 8 hours",Moderate,Yes,4,5,No,Yes,A2,121
+M,30,1,5,"Less than 5 hours",Moderate,Yes,0,1,No,No,A2,122
+M,27,1,2,"7-8 hours",Healthy,Yes,10,1,No,No,A2,123
+F,26,4,1,"5-6 hours",Unhealthy,Yes,0,1,No,Yes,A2,124
+M,31,5,5,"Less than 5 hours",Healthy,Yes,12,2,Yes,Yes,A3,125
+M,28,3,3,"More than 8 hours",Unhealthy,Yes,6,3,Yes,Yes,A2,126
+F,29,3,5,"5-6 hours",Healthy,No,10,1,Yes,No,A2,127
+F,30,3,5,"5-6 hours",Healthy,Yes,10,3,No,No,A2,128
+F,26,2,5,"More than 8 hours",Moderate,Yes,10,4,Yes,Yes,A2,129
+F,34,3,4,"Less than 5 hours",Unhealthy,Yes,12,1,Yes,Yes,A3,130
+F,29,5,5,"7-8 hours",Moderate,Yes,6,2,Yes,Yes,A2,131
+F,20,3,2,"More than 8 hours",Healthy,No,2,2,No,No,A1,132
+M,32,5,1,"5-6 hours",Moderate,Yes,12,5,No,Yes,A3,133
+F,29,2,4,"Less than 5 hours",Unhealthy,No,11,2,Yes,No,A2,134
+M,25,2,3,"More than 8 hours",Moderate,No,2,4,Yes,No,A2,135
+M,25,5,3,"More than 8 hours",Unhealthy,Yes,6,4,No,Yes,A2,136
+M,20,1,3,"More than 8 hours",Healthy,Yes,0,1,No,No,A1,137
+F,33,2,5,"Less than 5 hours",Moderate,Yes,3,3,Yes,No,A3,138
+F,28,1,2,"5-6 hours",Healthy,Yes,3,4,Yes,No,A2,139
+F,32,1,1,"More than 8 hours",Moderate,Yes,6,2,No,No,A3,140
+M,20,4,1,"Less than 5 hours",Unhealthy,No,4,4,Yes,Yes,A1,141
+F,28,3,1,"More than 8 hours",Healthy,Yes,5,3,Yes,Yes,A2,142
+M,34,5,3,"Less than 5 hours",Moderate,Yes,11,5,No,Yes,A3,143
+M,32,5,2,"5-6 hours",Moderate,Yes,12,3,No,Yes,A3,144
+F,33,4,1,"5-6 hours",Healthy,Yes,12,1,No,Yes,A3,145
+F,21,5,3,"7-8 hours",Moderate,No,9,2,No,Yes,A1,146
+F,19,4,3,"5-6 hours",Healthy,No,5,2,Yes,Yes,A1,147
+M,33,3,3,"Less than 5 hours",Healthy,No,12,1,Yes,No,A3,148
+M,26,5,1,"Less than 5 hours",Unhealthy,Yes,10,5,No,Yes,A2,149
+M,27,4,2,"More than 8 hours",Moderate,Yes,4,3,No,Yes,A2,150
+F,25,3,3,"5-6 hours",Unhealthy,Yes,12,4,Yes,Yes,A2,151
+M,26,5,4,"7-8 hours",Unhealthy,No,3,2,Yes,No,A2,152
+F,22,1,1,"Less than 5 hours",Healthy,No,2,2,No,No,A1,153
+M,19,5,2,"5-6 hours",Healthy,Yes,11,3,Yes,Yes,A1,154
+M,24,3,2,"Less than 5 hours",Unhealthy,Yes,5,1,Yes,Yes,A1,155
+F,21,5,1,"More than 8 hours",Moderate,No,11,3,No,Yes,A1,156
+M,26,4,5,"Less than 5 hours",Unhealthy,No,4,1,Yes,No,A2,157
+F,24,4,4,"Less than 5 hours",Healthy,Yes,11,2,No,Yes,A1,158
+M,25,1,3,"7-8 hours",Unhealthy,No,8,1,Yes,No,A2,159
+M,26,4,3,"7-8 hours",Healthy,Yes,7,4,Yes,Yes,A2,160
+F,21,3,3,"7-8 hours",Moderate,Yes,8,5,Yes,Yes,A1,161
+F,19,1,2,"More than 8 hours",Healthy,No,7,5,No,No,A1,162
+M,29,1,1,"7-8 hours",Healthy,No,6,1,Yes,No,A2,163
+F,22,3,5,"Less than 5 hours",Healthy,Yes,7,5,No,Yes,A1,164
+M,30,3,2,"Less than 5 hours",Healthy,Yes,1,1,No,No,A2,165
+M,22,1,3,"7-8 hours",Unhealthy,No,6,4,No,No,A1,166
+M,32,3,1,"7-8 hours",Unhealthy,Yes,1,4,No,Yes,A3,167
+M,21,1,2,"5-6 hours",Healthy,Yes,9,4,No,Yes,A1,168
+M,21,3,2,"7-8 hours",Unhealthy,Yes,1,5,No,Yes,A1,169
+M,25,5,3,"More than 8 hours",Unhealthy,No,7,3,No,Yes,A2,170
+M,25,5,2,"Less than 5 hours",Healthy,No,9,1,Yes,Yes,A2,171
+F,20,2,3,"7-8 hours",Unhealthy,Yes,0,3,Yes,Yes,A1,172
+F,29,2,2,"Less than 5 hours",Moderate,Yes,12,1,No,Yes,A2,173
+M,21,1,5,"5-6 hours",Healthy,Yes,10,2,Yes,No,A1,174
+F,34,3,4,"More than 8 hours",Healthy,Yes,6,3,No,No,A3,175
+M,33,4,1,"Less than 5 hours",Moderate,No,4,5,No,Yes,A3,176
+F,20,3,4,"More than 8 hours",Unhealthy,Yes,3,4,Yes,Yes,A1,177
+F,23,5,1,"7-8 hours",Healthy,No,3,4,Yes,Yes,A1,178
+F,18,5,4,"7-8 hours",Moderate,Yes,9,1,No,Yes,A1,179
+M,27,5,2,"5-6 hours",Unhealthy,Yes,12,3,Yes,Yes,A2,180
+F,27,5,5,"Less than 5 hours",Unhealthy,No,9,2,No,No,A2,181
+F,26,3,2,"Less than 5 hours",Unhealthy,No,6,5,Yes,Yes,A2,182
+M,26,1,4,"5-6 hours",Unhealthy,Yes,10,4,Yes,Yes,A2,183
+F,20,3,4,"Less than 5 hours",Moderate,No,12,3,Yes,Yes,A1,184
+M,20,2,4,"Less than 5 hours",Healthy,No,12,5,Yes,Yes,A1,185
+M,32,3,4,"5-6 hours",Moderate,Yes,12,3,Yes,Yes,A3,186
+M,31,5,4,"5-6 hours",Healthy,No,12,3,No,No,A3,187
+M,34,1,4,"7-8 hours",Healthy,Yes,12,3,No,No,A3,188
+F,24,2,2,"5-6 hours",Moderate,Yes,5,3,No,Yes,A1,189
+M,18,3,4,"5-6 hours",Healthy,Yes,9,1,No,Yes,A1,190
+F,24,1,3,"5-6 hours",Moderate,No,3,5,No,No,A1,191
+M,20,3,5,"More than 8 hours",Unhealthy,No,11,4,No,No,A1,192
+F,28,2,4,"7-8 hours",Healthy,Yes,2,4,Yes,No,A2,193
+M,24,4,1,"7-8 hours",Moderate,No,5,3,Yes,Yes,A1,194
+F,31,1,3,"7-8 hours",Healthy,No,12,3,Yes,No,A3,195
+M,21,1,4,"Less than 5 hours",Moderate,Yes,5,5,Yes,Yes,A1,196
+M,21,1,5,"5-6 hours",Unhealthy,Yes,1,1,No,No,A1,197
+M,18,5,2,"7-8 hours",Unhealthy,Yes,8,2,Yes,Yes,A1,198
+M,19,5,1,"More than 8 hours",Moderate,No,2,3,No,Yes,A1,199
+M,24,2,4,"5-6 hours",Healthy,No,12,4,Yes,No,A1,200
+M,28,4,2,"7-8 hours",Unhealthy,Yes,11,3,No,Yes,A2,201
+M,33,1,2,"Less than 5 hours",Healthy,No,1,3,No,No,A3,202
+M,34,3,4,"7-8 hours",Healthy,No,8,3,No,No,A3,203
+F,21,5,1,"More than 8 hours",Unhealthy,No,11,5,No,Yes,A1,204
+F,25,5,4,"Less than 5 hours",Healthy,No,7,1,No,No,A2,205
+M,20,4,4,"5-6 hours",Unhealthy,Yes,11,2,Yes,Yes,A1,206
+F,34,1,4,"7-8 hours",Moderate,No,5,1,Yes,No,A3,207
+M,29,5,3,"5-6 hours",Healthy,No,11,2,Yes,Yes,A2,208
+M,23,1,1,"7-8 hours",Healthy,No,2,5,Yes,No,A1,209
+M,27,2,5,"5-6 hours",Healthy,Yes,10,3,No,No,A2,210
+F,32,5,1,"5-6 hours",Healthy,Yes,7,1,Yes,Yes,A3,211
+F,32,2,4,"5-6 hours",Moderate,No,10,1,Yes,No,A3,212
+F,33,5,4,"7-8 hours",Moderate,Yes,12,3,No,Yes,A3,213
+F,28,4,2,"Less than 5 hours",Moderate,Yes,11,5,Yes,Yes,A2,214
+M,22,2,4,"7-8 hours",Moderate,Yes,0,2,No,No,A1,215
+M,34,1,3,"More than 8 hours",Moderate,Yes,8,1,No,No,A3,216
+F,24,2,3,"More than 8 hours",Healthy,Yes,0,5,Yes,Yes,A1,217
+F,24,4,2,"Less than 5 hours",Unhealthy,No,8,5,Yes,Yes,A1,218
+M,26,4,4,"5-6 hours",Unhealthy,No,9,1,Yes,No,A2,219
+F,25,3,2,"More than 8 hours",Moderate,No,0,4,Yes,No,A2,220
+M,22,2,5,"Less than 5 hours",Moderate,No,10,5,No,No,A1,221
+M,23,2,5,"Less than 5 hours",Unhealthy,No,8,5,No,No,A1,222
+F,20,3,4,"7-8 hours",Healthy,Yes,11,4,No,Yes,A1,223
+M,22,1,5,"More than 8 hours",Moderate,No,12,4,No,No,A1,224
+F,24,5,4,"7-8 hours",Moderate,Yes,2,4,No,Yes,A1,225
+M,29,3,1,"More than 8 hours",Moderate,Yes,4,1,Yes,Yes,A2,226
+M,29,1,3,"Less than 5 hours",Unhealthy,Yes,2,3,No,No,A2,227
+F,19,1,5,"Less than 5 hours",Moderate,No,3,3,Yes,No,A1,228
+F,28,4,5,"5-6 hours",Unhealthy,No,3,4,No,No,A2,229
+F,22,2,2,"Less than 5 hours",Healthy,Yes,0,1,Yes,No,A1,230
+M,20,4,2,"Less than 5 hours",Unhealthy,Yes,5,4,Yes,Yes,A1,231
+M,28,2,2,"More than 8 hours",Unhealthy,Yes,1,1,No,No,A2,232
+F,28,2,4,"5-6 hours",Healthy,No,10,5,Yes,No,A2,233
+F,30,5,3,"More than 8 hours",Moderate,Yes,6,2,No,Yes,A2,234
+F,24,2,4,"5-6 hours",Unhealthy,No,5,2,No,No,A1,235
+F,29,4,2,"Less than 5 hours",Moderate,No,0,1,Yes,No,A2,236
+F,23,2,1,"7-8 hours",Unhealthy,Yes,10,4,Yes,Yes,A1,237
+M,29,4,4,"7-8 hours",Unhealthy,Yes,6,2,No,Yes,A2,238
+F,24,5,2,"5-6 hours",Moderate,Yes,7,3,No,Yes,A1,239
+M,24,1,3,"5-6 hours",Moderate,Yes,3,2,Yes,No,A1,240
+F,34,2,5,"5-6 hours",Healthy,No,11,4,No,No,A3,241
+F,31,3,4,"7-8 hours",Moderate,No,3,2,No,No,A3,242
+M,19,2,4,"Less than 5 hours",Moderate,Yes,5,4,Yes,Yes,A1,243
+F,23,1,4,"More than 8 hours",Moderate,Yes,4,1,No,No,A1,244
+F,30,3,3,"5-6 hours",Moderate,No,12,1,Yes,No,A2,245
+F,22,1,2,"7-8 hours",Unhealthy,No,1,2,No,No,A1,246
+M,19,3,3,"More than 8 hours",Unhealthy,Yes,8,1,No,Yes,A1,247
+M,25,3,2,"More than 8 hours",Unhealthy,Yes,8,1,No,Yes,A2,248
+F,30,5,2,"7-8 hours",Moderate,Yes,9,2,No,Yes,A2,249
+M,29,2,5,"7-8 hours",Healthy,No,11,1,No,No,A2,250
+M,21,2,3,"5-6 hours",Unhealthy,Yes,6,5,Yes,Yes,A1,251
+M,22,3,4,"Less than 5 hours",Healthy,Yes,5,4,No,Yes,A1,252
+F,18,4,3,"5-6 hours",Unhealthy,Yes,12,5,Yes,Yes,A1,253
+M,32,5,5,"More than 8 hours",Healthy,Yes,10,2,No,No,A3,254
+M,25,1,1,"More than 8 hours",Healthy,No,9,2,No,No,A2,255
+M,28,5,1,"Less than 5 hours",Unhealthy,No,12,3,No,Yes,A2,256
+M,30,1,5,"5-6 hours",Moderate,Yes,10,3,No,No,A2,257
+F,28,4,3,"More than 8 hours",Healthy,Yes,12,5,Yes,Yes,A2,258
+M,18,3,4,"5-6 hours",Healthy,Yes,8,4,Yes,Yes,A1,259
+F,29,3,2,"Less than 5 hours",Moderate,No,5,2,Yes,No,A2,260
+M,20,3,4,"Less than 5 hours",Moderate,No,9,5,Yes,Yes,A1,261
+F,34,2,5,"7-8 hours",Healthy,Yes,8,3,Yes,No,A3,262
+F,27,2,3,"5-6 hours",Unhealthy,No,11,2,Yes,No,A2,263
+F,32,2,3,"7-8 hours",Moderate,No,6,1,No,No,A3,264
+F,21,5,1,"5-6 hours",Moderate,No,12,3,No,Yes,A1,265
+M,21,1,3,"5-6 hours",Moderate,No,7,3,Yes,No,A1,266
+M,34,4,1,"7-8 hours",Unhealthy,Yes,11,5,No,Yes,A3,267
+M,24,3,4,"Less than 5 hours",Moderate,Yes,8,3,No,Yes,A1,268
+F,34,3,5,"More than 8 hours",Moderate,Yes,4,5,No,No,A3,269
+M,24,5,2,"7-8 hours",Unhealthy,No,4,5,No,Yes,A1,270
+M,34,1,2,"Less than 5 hours",Moderate,No,7,4,Yes,No,A3,271
+M,29,5,5,"More than 8 hours",Moderate,Yes,4,1,Yes,No,A2,272
+F,28,3,4,"7-8 hours",Moderate,No,3,1,No,No,A2,273
+F,26,2,3,"5-6 hours",Healthy,No,12,5,No,No,A2,274
+M,29,3,1,"7-8 hours",Unhealthy,Yes,9,3,Yes,Yes,A2,275
+M,29,4,5,"More than 8 hours",Moderate,No,6,2,No,No,A2,276
+M,26,5,2,"More than 8 hours",Unhealthy,No,8,3,No,Yes,A2,277
+M,19,5,3,"7-8 hours",Healthy,Yes,5,2,Yes,Yes,A1,278
+F,25,4,4,"Less than 5 hours",Moderate,No,1,1,No,No,A2,279
+F,28,5,2,"5-6 hours",Healthy,Yes,3,5,No,Yes,A2,280
+M,23,1,5,"Less than 5 hours",Moderate,No,11,2,Yes,No,A1,281
+M,24,2,1,"Less than 5 hours",Unhealthy,Yes,8,5,No,Yes,A1,282
+F,23,3,5,"5-6 hours",Healthy,No,1,5,Yes,No,A1,283
+M,25,2,2,"More than 8 hours",Moderate,Yes,2,4,No,Yes,A2,284
+M,19,3,1,"Less than 5 hours",Unhealthy,No,10,4,No,Yes,A1,285
+F,19,2,5,"More than 8 hours",Moderate,No,1,3,Yes,No,A1,286
+F,25,1,2,"7-8 hours",Healthy,No,12,4,Yes,No,A2,287
+M,33,4,4,"More than 8 hours",Healthy,No,8,1,Yes,No,A3,288
+M,18,5,3,"More than 8 hours",Unhealthy,No,6,2,Yes,Yes,A1,289
+M,29,5,2,"More than 8 hours",Unhealthy,No,1,4,Yes,Yes,A2,290
+M,24,2,5,"7-8 hours",Unhealthy,Yes,5,4,No,Yes,A1,291
+F,20,1,5,"Less than 5 hours",Healthy,No,8,5,No,No,A1,292
+F,20,3,2,"5-6 hours",Unhealthy,Yes,10,5,No,Yes,A1,293
+F,31,2,1,"Less than 5 hours",Moderate,Yes,5,2,No,Yes,A3,294
+M,30,3,2,"5-6 hours",Moderate,No,0,4,No,No,A2,295
+M,33,2,5,"Less than 5 hours",Moderate,Yes,0,1,Yes,No,A3,296
+F,27,3,3,"7-8 hours",Unhealthy,No,11,1,No,No,A2,297
+M,29,2,3,"7-8 hours",Moderate,No,1,2,No,No,A2,298
+M,27,3,1,"5-6 hours",Moderate,Yes,9,5,Yes,Yes,A2,299
+F,27,2,3,"Less than 5 hours",Healthy,Yes,8,3,Yes,Yes,A2,300
+M,31,4,1,"More than 8 hours",Healthy,Yes,7,2,No,Yes,A3,301
+M,30,4,1,"Less than 5 hours",Moderate,No,8,2,No,No,A2,302
+M,24,4,2,"5-6 hours",Unhealthy,No,12,2,No,Yes,A1,303
+M,32,3,4,"Less than 5 hours",Healthy,Yes,7,1,No,No,A3,304
+M,25,1,4,"7-8 hours",Unhealthy,Yes,12,4,No,Yes,A2,305
+F,18,1,5,"More than 8 hours",Moderate,Yes,7,5,No,Yes,A1,306
+M,33,2,4,"Less than 5 hours",Unhealthy,Yes,12,4,Yes,Yes,A3,307
+M,21,3,5,"More than 8 hours",Healthy,Yes,5,1,Yes,No,A1,308
+M,27,1,2,"7-8 hours",Unhealthy,Yes,12,1,No,No,A2,309
+F,27,4,2,"7-8 hours",Unhealthy,Yes,0,2,No,Yes,A2,310
+M,33,3,4,"More than 8 hours",Unhealthy,Yes,9,1,Yes,No,A3,311
+M,25,5,2,"More than 8 hours",Moderate,No,4,5,No,Yes,A2,312
+M,28,1,1,"More than 8 hours",Unhealthy,Yes,8,2,No,No,A2,313
+M,32,1,3,"7-8 hours",Unhealthy,Yes,0,4,Yes,No,A3,314
+M,21,1,5,"More than 8 hours",Unhealthy,No,2,2,Yes,No,A1,315
+M,26,3,4,"More than 8 hours",Unhealthy,Yes,11,5,No,Yes,A2,316
+M,29,2,4,"More than 8 hours",Unhealthy,No,10,5,No,No,A2,317
+M,33,3,2,"7-8 hours",Healthy,No,8,2,Yes,No,A3,318
+F,31,1,3,"7-8 hours",Unhealthy,No,10,1,Yes,No,A3,319
+M,20,2,3,"More than 8 hours",Unhealthy,No,3,1,No,No,A1,320
+M,33,3,4,"More than 8 hours",Moderate,No,7,3,No,No,A3,321
+M,27,2,5,"Less than 5 hours",Moderate,No,2,5,Yes,No,A2,322
+M,28,5,3,"Less than 5 hours",Healthy,No,1,2,No,No,A2,323
+F,32,4,4,"5-6 hours",Healthy,No,2,2,No,No,A3,324
+F,31,1,2,"7-8 hours",Moderate,Yes,9,4,No,No,A3,325
+M,26,2,1,"5-6 hours",Moderate,No,8,3,Yes,No,A2,326
+M,28,3,4,"5-6 hours",Moderate,Yes,10,2,No,Yes,A2,327
+M,24,4,3,"More than 8 hours",Moderate,No,6,4,Yes,Yes,A1,328
+F,21,5,4,"More than 8 hours",Unhealthy,No,0,5,No,Yes,A1,329
+M,19,3,2,"More than 8 hours",Unhealthy,Yes,3,1,No,Yes,A1,330
+M,31,2,3,"Less than 5 hours",Moderate,No,10,3,No,No,A3,331
+M,31,1,2,"7-8 hours",Unhealthy,No,8,3,No,No,A3,332
+F,33,5,4,"Less than 5 hours",Moderate,No,6,3,Yes,No,A3,333
+F,18,5,2,"Less than 5 hours",Moderate,No,2,3,Yes,Yes,A1,334
+F,22,3,3,"7-8 hours",Moderate,Yes,7,4,No,Yes,A1,335
+F,34,3,5,"Less than 5 hours",Moderate,Yes,3,5,No,No,A3,336
+F,24,5,2,"5-6 hours",Healthy,No,3,5,No,Yes,A1,337
+F,30,3,4,"5-6 hours",Healthy,Yes,4,3,Yes,No,A2,338
+F,28,4,3,"5-6 hours",Unhealthy,Yes,6,3,Yes,Yes,A2,339
+M,22,5,2,"7-8 hours",Unhealthy,Yes,12,4,No,Yes,A1,340
+F,33,2,4,"Less than 5 hours",Moderate,Yes,10,3,Yes,Yes,A3,341
+F,34,3,2,"7-8 hours",Unhealthy,Yes,0,4,Yes,Yes,A3,342
+M,29,1,5,"More than 8 hours",Unhealthy,No,2,1,No,No,A2,343
+M,18,3,4,"7-8 hours",Unhealthy,Yes,9,3,Yes,Yes,A1,344
+F,32,5,3,"7-8 hours",Healthy,Yes,3,3,No,Yes,A3,345
+F,30,2,3,"7-8 hours",Unhealthy,Yes,2,3,No,No,A2,346
+F,19,3,4,"7-8 hours",Healthy,Yes,10,2,No,Yes,A1,347
+F,18,2,4,"7-8 hours",Healthy,No,9,2,No,No,A1,348
+F,30,5,4,"More than 8 hours",Unhealthy,No,12,1,Yes,No,A2,349
+F,24,3,1,"5-6 hours",Healthy,No,6,4,Yes,Yes,A1,350
+M,22,2,4,"Less than 5 hours",Healthy,No,3,3,No,No,A1,351
+F,27,5,1,"7-8 hours",Unhealthy,No,7,1,Yes,Yes,A2,352
+M,34,4,5,"Less than 5 hours",Moderate,Yes,3,2,Yes,No,A3,353
+F,32,4,4,"Less than 5 hours",Unhealthy,Yes,4,1,No,No,A3,354
+M,25,4,3,"Less than 5 hours",Unhealthy,No,1,4,No,Yes,A2,355
+F,24,1,5,"5-6 hours",Healthy,No,11,2,Yes,No,A1,356
+M,33,5,4,"5-6 hours",Moderate,Yes,0,5,No,Yes,A3,357
+M,20,2,3,"More than 8 hours",Unhealthy,No,0,3,Yes,No,A1,358
+M,22,3,4,"5-6 hours",Healthy,Yes,11,2,Yes,Yes,A1,359
+M,22,3,4,"5-6 hours",Moderate,No,2,4,Yes,No,A1,360
+M,20,2,5,"More than 8 hours",Unhealthy,Yes,8,5,Yes,Yes,A1,361
+F,29,5,2,"5-6 hours",Moderate,Yes,8,4,No,Yes,A2,362
+F,18,3,5,"7-8 hours",Moderate,No,4,1,Yes,No,A1,363
+F,27,2,2,"Less than 5 hours",Healthy,No,3,4,No,No,A2,364
+M,20,3,3,"5-6 hours",Moderate,Yes,8,5,No,Yes,A1,365
+M,20,3,1,"More than 8 hours",Unhealthy,Yes,9,2,No,Yes,A1,366
+M,18,3,3,"7-8 hours",Moderate,No,6,3,No,No,A1,367
+F,28,4,4,"Less than 5 hours",Moderate,No,2,1,No,No,A2,368
+F,30,2,2,"Less than 5 hours",Healthy,No,10,4,No,No,A2,369
+M,34,2,3,"5-6 hours",Moderate,No,12,2,No,No,A3,370
+M,27,2,3,"5-6 hours",Unhealthy,No,7,2,Yes,No,A2,371
+F,18,4,1,"More than 8 hours",Healthy,No,10,1,Yes,Yes,A1,372
+F,31,1,3,"5-6 hours",Moderate,No,8,1,Yes,No,A3,373
+M,20,3,4,"Less than 5 hours",Healthy,No,3,3,Yes,No,A1,374
+F,22,1,4,"7-8 hours",Unhealthy,Yes,10,2,Yes,Yes,A1,375
+M,19,5,1,"Less than 5 hours",Healthy,Yes,7,3,No,Yes,A1,376
+M,34,5,1,"Less than 5 hours",Moderate,Yes,6,4,No,Yes,A3,377
+M,32,2,1,"Less than 5 hours",Unhealthy,Yes,7,1,No,Yes,A3,378
+M,26,4,3,"7-8 hours",Healthy,No,5,4,Yes,No,A2,379
+F,25,3,5,"7-8 hours",Unhealthy,No,9,5,No,No,A2,380
+M,32,5,1,"More than 8 hours",Healthy,No,2,3,Yes,No,A3,381
+M,19,4,1,"More than 8 hours",Moderate,Yes,2,2,No,Yes,A1,382
+M,27,2,4,"More than 8 hours",Unhealthy,No,3,3,No,No,A2,383
+F,24,5,1,"More than 8 hours",Moderate,Yes,6,5,No,Yes,A1,384
+M,32,5,3,"More than 8 hours",Healthy,No,7,1,No,No,A3,385
+M,24,2,2,"5-6 hours",Healthy,No,9,2,Yes,No,A1,386
+F,34,3,1,"More than 8 hours",Healthy,Yes,5,4,No,Yes,A3,387
+F,29,3,4,"More than 8 hours",Moderate,Yes,6,5,No,Yes,A2,388
+F,19,4,5,"7-8 hours",Moderate,Yes,4,4,Yes,Yes,A1,389
+F,22,5,5,"5-6 hours",Unhealthy,No,0,3,No,No,A1,390
+F,21,2,1,"5-6 hours",Healthy,Yes,1,4,Yes,Yes,A1,391
+F,34,2,5,"Less than 5 hours",Moderate,Yes,1,1,Yes,No,A3,392
+M,29,5,4,"7-8 hours",Unhealthy,Yes,5,5,No,Yes,A2,393
+F,26,4,2,"More than 8 hours",Healthy,No,4,2,Yes,No,A2,394
+F,27,4,2,"5-6 hours",Healthy,No,1,4,No,No,A2,395
+M,30,3,2,"7-8 hours",Moderate,Yes,10,5,Yes,Yes,A2,396
+M,24,3,5,"Less than 5 hours",Healthy,No,6,1,Yes,No,A1,397
+M,27,3,4,"5-6 hours",Healthy,No,11,1,No,No,A2,398
+M,31,5,2,"More than 8 hours",Unhealthy,No,10,5,Yes,Yes,A3,399
+F,30,5,4,"7-8 hours",Healthy,No,6,4,Yes,No,A2,400
+M,30,3,3,"5-6 hours",Moderate,No,4,4,Yes,No,A2,401
+F,32,1,3,"Less than 5 hours",Healthy,Yes,5,4,Yes,No,A3,402
+M,33,3,2,"More than 8 hours",Moderate,No,5,1,No,No,A3,403
+M,33,2,5,"More than 8 hours",Unhealthy,No,9,3,Yes,No,A3,404
+M,22,2,1,"Less than 5 hours",Unhealthy,Yes,12,2,No,Yes,A1,405
+F,30,5,1,"Less than 5 hours",Unhealthy,No,9,1,No,Yes,A2,406
+M,24,1,2,"More than 8 hours",Unhealthy,Yes,0,2,Yes,No,A1,407
+M,29,3,3,"7-8 hours",Unhealthy,Yes,1,3,Yes,Yes,A2,408
+M,19,2,4,"More than 8 hours",Unhealthy,No,6,3,No,No,A1,409
+M,32,5,1,"Less than 5 hours",Moderate,Yes,3,1,Yes,Yes,A3,410
+F,21,1,2,"5-6 hours",Moderate,Yes,2,2,No,No,A1,411
+F,18,3,1,"More than 8 hours",Moderate,No,3,1,Yes,No,A1,412
+F,25,3,4,"5-6 hours",Healthy,No,4,2,No,No,A2,413
+M,34,3,4,"7-8 hours",Unhealthy,Yes,1,2,No,No,A3,414
+F,20,4,5,"More than 8 hours",Healthy,Yes,6,4,Yes,Yes,A1,415
+F,31,5,2,"Less than 5 hours",Healthy,Yes,8,5,Yes,Yes,A3,416
+F,23,5,1,"5-6 hours",Healthy,No,12,3,No,Yes,A1,417
+M,23,4,5,"5-6 hours",Moderate,No,4,1,No,No,A1,418
+M,27,1,5,"Less than 5 hours",Healthy,No,5,2,Yes,No,A2,419
+F,21,1,1,"7-8 hours",Moderate,No,11,3,No,No,A1,420
+F,29,1,2,"Less than 5 hours",Unhealthy,Yes,4,5,No,Yes,A2,421
+F,20,4,1,"5-6 hours",Unhealthy,No,4,5,No,Yes,A1,422
+M,34,3,5,"7-8 hours",Moderate,Yes,4,5,No,No,A3,423
+M,32,3,3,"5-6 hours",Healthy,Yes,8,4,Yes,Yes,A3,424
+M,33,5,1,"Less than 5 hours",Healthy,No,10,2,No,Yes,A3,425
+F,28,5,2,"Less than 5 hours",Unhealthy,Yes,4,1,No,Yes,A2,426
+M,23,3,3,"7-8 hours",Unhealthy,Yes,11,1,Yes,Yes,A1,427
+M,28,4,3,"Less than 5 hours",Healthy,Yes,7,5,No,Yes,A2,428
+F,20,4,5,"5-6 hours",Moderate,Yes,11,4,No,Yes,A1,429
+F,28,3,5,"7-8 hours",Unhealthy,Yes,5,1,Yes,No,A2,430
+F,33,1,4,"More than 8 hours",Unhealthy,No,12,5,No,No,A3,431
+F,29,4,3,"7-8 hours",Unhealthy,Yes,4,2,Yes,Yes,A2,432
+F,29,3,5,"5-6 hours",Healthy,No,9,1,No,No,A2,433
+F,25,2,2,"More than 8 hours",Unhealthy,No,4,5,No,No,A2,434
+M,23,3,1,"Less than 5 hours",Healthy,No,8,2,No,No,A1,435
+M,23,1,1,"5-6 hours",Unhealthy,Yes,1,4,No,Yes,A1,436
+F,28,4,2,"Less than 5 hours",Healthy,No,3,5,No,No,A2,437
+M,25,4,2,"Less than 5 hours",Moderate,No,1,3,Yes,Yes,A2,438
+M,26,2,1,"More than 8 hours",Unhealthy,Yes,3,3,No,Yes,A2,439
+F,33,1,1,"Less than 5 hours",Moderate,No,10,4,Yes,No,A3,440
+F,28,3,3,"Less than 5 hours",Healthy,No,3,1,No,No,A2,441
+F,19,1,5,"More than 8 hours",Moderate,No,2,1,Yes,No,A1,442
+M,24,4,5,"7-8 hours",Moderate,No,4,1,No,No,A1,443
+F,28,1,1,"7-8 hours",Healthy,No,2,3,Yes,No,A2,444
+M,34,3,4,"5-6 hours",Healthy,No,4,2,Yes,No,A3,445
+M,29,1,3,"5-6 hours",Unhealthy,Yes,2,5,Yes,Yes,A2,446
+M,33,4,3,"7-8 hours",Unhealthy,Yes,6,3,No,Yes,A3,447
+M,27,5,2,"7-8 hours",Healthy,Yes,8,1,No,Yes,A2,448
+M,23,3,2,"5-6 hours",Moderate,No,8,5,No,Yes,A1,449
+M,19,2,5,"Less than 5 hours",Moderate,No,1,4,No,No,A1,450
+F,24,4,5,"7-8 hours",Unhealthy,Yes,4,5,Yes,Yes,A1,451
+F,25,4,4,"5-6 hours",Healthy,No,5,2,No,No,A2,452
+F,29,5,3,"7-8 hours",Moderate,No,12,5,No,Yes,A2,453
+F,18,2,5,"7-8 hours",Moderate,No,8,2,No,No,A1,454
+M,27,2,4,"Less than 5 hours",Healthy,Yes,5,4,Yes,Yes,A2,455
+F,21,3,2,"7-8 hours",Unhealthy,Yes,6,1,Yes,Yes,A1,456
+F,28,4,2,"More than 8 hours",Moderate,No,0,3,No,No,A2,457
+F,18,1,5,"Less than 5 hours",Unhealthy,No,11,5,Yes,Yes,A1,458
+M,19,4,2,"5-6 hours",Moderate,No,11,1,Yes,Yes,A1,459
+M,32,2,5,"Less than 5 hours",Unhealthy,Yes,9,5,No,Yes,A3,460
+M,26,5,4,"Less than 5 hours",Unhealthy,Yes,11,1,Yes,Yes,A2,461
+M,28,2,5,"5-6 hours",Moderate,Yes,2,4,No,No,A2,462
+F,27,4,2,"5-6 hours",Unhealthy,No,2,4,Yes,Yes,A2,463
+F,24,4,3,"Less than 5 hours",Healthy,Yes,3,5,Yes,Yes,A1,464
+F,22,5,2,"7-8 hours",Moderate,Yes,5,1,Yes,Yes,A1,465
+M,28,5,5,"More than 8 hours",Healthy,Yes,10,2,No,Yes,A2,466
+F,27,3,4,"5-6 hours",Healthy,No,0,2,No,No,A2,467
+F,28,5,1,"More than 8 hours",Moderate,No,8,3,Yes,Yes,A2,468
+F,31,5,4,"More than 8 hours",Healthy,No,6,2,No,No,A3,469
+F,20,5,4,"More than 8 hours",Unhealthy,No,8,3,Yes,Yes,A1,470
+M,28,3,2,"More than 8 hours",Healthy,No,3,1,Yes,No,A2,471
+M,29,3,3,"7-8 hours",Moderate,No,6,1,Yes,No,A2,472
+M,31,1,3,"Less than 5 hours",Healthy,Yes,4,3,No,No,A3,473
+M,30,2,3,"Less than 5 hours",Healthy,Yes,6,3,No,No,A2,474
+F,27,5,2,"5-6 hours",Unhealthy,Yes,7,2,No,Yes,A2,475
+F,21,1,1,"Less than 5 hours",Moderate,No,12,1,No,No,A1,476
+F,24,1,2,"5-6 hours",Moderate,Yes,9,5,No,Yes,A1,477
+F,19,3,5,"5-6 hours",Healthy,No,3,3,No,No,A1,478
+M,31,1,4,"More than 8 hours",Healthy,No,4,4,Yes,No,A3,479
+M,23,3,5,"5-6 hours",Healthy,Yes,10,5,Yes,Yes,A1,480
+F,32,3,1,"7-8 hours",Moderate,Yes,7,3,Yes,Yes,A3,481
+F,24,1,1,"Less than 5 hours",Moderate,No,0,3,Yes,No,A1,482
+F,34,3,3,"More than 8 hours",Moderate,No,12,5,No,No,A3,483
+M,20,3,3,"More than 8 hours",Healthy,Yes,6,5,Yes,Yes,A1,484
+M,23,1,1,"7-8 hours",Unhealthy,Yes,7,2,No,Yes,A1,485
+F,34,1,4,"More than 8 hours",Moderate,No,11,3,No,No,A3,486
+M,33,4,5,"More than 8 hours",Moderate,Yes,8,1,No,No,A3,487
+M,18,5,5,"More than 8 hours",Healthy,No,7,1,Yes,No,A1,488
+M,18,5,5,"7-8 hours",Healthy,Yes,6,2,No,Yes,A1,489
+M,34,3,1,"7-8 hours",Moderate,No,7,3,No,No,A3,490
+M,34,1,1,"5-6 hours",Healthy,No,7,1,No,No,A3,491
+F,20,4,3,"7-8 hours",Healthy,Yes,12,3,Yes,Yes,A1,492
+M,34,3,2,"5-6 hours",Moderate,No,4,3,Yes,No,A3,493
+F,24,1,5,"7-8 hours",Unhealthy,Yes,10,5,Yes,Yes,A1,494
+F,25,5,5,"7-8 hours",Unhealthy,No,9,4,No,Yes,A2,495
+F,31,4,5,"7-8 hours",Moderate,Yes,10,4,Yes,Yes,A3,496
+F,34,2,4,"7-8 hours",Moderate,No,10,1,No,No,A3,497
+F,32,3,4,"5-6 hours",Moderate,Yes,12,1,No,No,A3,498
+M,29,1,3,"More than 8 hours",Unhealthy,No,1,2,Yes,No,A2,499
+F,19,4,5,"Less than 5 hours",Moderate,No,6,2,Yes,No,A1,500
+F,19,1,1,"More than 8 hours",Unhealthy,No,6,2,Yes,No,A1,501
+M,28,1,3,"7-8 hours",Moderate,Yes,10,5,No,Yes,A2,502
